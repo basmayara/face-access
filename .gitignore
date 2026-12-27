@@ -1,0 +1,47 @@
+# Private runtime data: face samples, alert snapshots, access logs,
+# SQLite databases, email outbox
+data/
+employees/
+alerts/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.csv
+*.npy
+*.npz
+*.pkl
+lbph_model.yml
+alert_*.jpg
+
+# Models: fetched by download_models.py
+models/
+*.onnx
+
+# Secrets and personal settings
+config_local.py
+.env
+.env.*
+.face_access/
+smtp_password*
+*.bin
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Editor, OS and generated files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.log
+*.pptx
+~$*
