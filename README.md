@@ -8,6 +8,13 @@ frames keeps the door locked, shows **Access Denied / Unknown** in red, sounds
 an alarm, saves a temporary dashboard image, and queues a text-only email.
 Failed liveness checks remain review items without an unknown-person email.
 
+## Demo
+
+![Demo: registering an employee, access granted, access denied, web dashboard](docs/demo.gif)
+
+This is the real app with a simulated camera. The faces are drawn characters,
+not real people, and email alerts are turned off.
+
 ## Quick start
 
 Requires Python 3.9+ with Tkinter (included in the python.org installers for
